@@ -1,0 +1,10 @@
+.env
+*.log
+data/
+index/
+vendor/
+__pycache__/
+eval/cache/
+eval/filings/
+eval/financebench/*.jsonl
+eval/.env
